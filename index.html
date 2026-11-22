@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="LPU campus transport information system">
+    <title>Gantavya | LPU Campus Transport</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="brand" href="#home" aria-label="Gantavya LPU Smart Transit home">
+                <img src="gantavya-logo.png" alt="Gantavya — LPU Smart Transit logo">
+            </a>
+            <nav aria-label="Main navigation">
+                <a href="#home">Home</a>
+                <a href="#benefits">About Gantavya</a>
+                <a href="#routes">Routes</a>
+                <a href="#timetable">Timetable</a>
+                <a href="#contacts">Contacts</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="home">
+        <section class="gantavya-hero" aria-labelledby="gantavyaTitle">
+            <div class="gantavya-hero-image" role="img" aria-label="LPU campus bus outside a university building"></div>
+            <div class="gantavya-hero-copy">
+                <p class="eyebrow">LPU CAMPUS MOBILITY</p>
+                <h1 id="gantavyaTitle">GANTAVYA</h1>
+                <h2>LPU Smart Transit</h2>
+                <p class="gantavya-tagline">“More Than a Route, It’s Your Next Chapter.”</p>
+                <article class="transport-card">
+                    <div class="transport-icon" aria-hidden="true">🚌</div>
+                    <div class="transport-copy">
+                        <h3>The LPU Transportation System</h3>
+                        <p>LPU’s campus connects students, hostels, academic blocks and key locations. Gantavya brings sample bus routes, stop timetables and transport contact information together in one convenient place.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="gantavya-benefits" id="benefits" aria-labelledby="benefitsTitle">
+            <div class="gantavya-benefits-intro">
+                <div class="gantavya-bulb" aria-hidden="true">💡</div>
+                <h2 id="benefitsTitle">How Gantavya Helps Students</h2>
+                <p>Explore sample campus bus routes and stop times, and find transport contact information. Gantavya brings essential campus travel information into one simple place.</p>
+            </div>
+            <div class="gantavya-feature-grid">
+                <a class="gantavya-feature" href="#routes">
+                    <span class="gantavya-feature-icon green" aria-hidden="true">⌖</span>
+                    <span><b>Explore Bus Routes</b><small>Search routes by route number, hostel or campus destination.</small></span>
+                </a>
+                <a class="gantavya-feature" href="#timetable">
+                    <span class="gantavya-feature-icon blue" aria-hidden="true">🚌</span>
+                    <span><b>Check Stop Timings</b><small>View scheduled arrival times for each stop on a selected route.</small></span>
+                </a>
+                <a class="gantavya-feature" href="#contacts">
+                    <span class="gantavya-feature-icon pink" aria-hidden="true">☎</span>
+                    <span><b>Contact Transport Support</b><small>Find the listed driver and transport support contact details.</small></span>
+                </a>
+                <a class="gantavya-feature" href="#routes">
+                    <span class="gantavya-feature-icon orange" aria-hidden="true">✓</span>
+                    <span><b>Travel with Clarity</b><small>Review route information before starting your campus journey.</small></span>
+                </a>
+            </div>
+        </section>
+
+        <section class="section" id="routes">
+            <div class="section-heading">
+                <div><p class="eyebrow">PLAN YOUR RIDE</p><h2>Bus route directory</h2></div>
+                <p>Search by route number, neighbourhood or campus destination.</p>
+            </div>
+
+            <form class="search-box" id="routeSearch">
+                <label class="visually-hidden" for="searchInput">Search routes</label>
+                <span aria-hidden="true">⌕</span>
+                <input id="searchInput" type="search" placeholder="Try “Boys Hostel”, “Library” or “Route 02”">
+                <button type="submit">Search</button>
+            </form>
+            <p class="search-message" id="searchMessage" aria-live="polite">Showing all sample routes.</p>
+            <div class="route-grid" id="routeList"></div>
+        </section>
+
+        <section class="section" id="timetable">
+            <div class="section-heading">
+                <div><p class="eyebrow">AT A GLANCE</p><h2>Stop timetable</h2></div>
+                <p>Select a route to view its scheduled arrival times at every stop.</p>
+            </div>
+            <div class="timetable-panel">
+                <div class="timetable-top">
+                    <label for="routeSelect">Choose bus route</label>
+                    <select id="routeSelect"></select>
+                </div>
+                <div class="route-summary" id="routeSummary"></div>
+                <div class="timeline" id="timeline" aria-live="polite"></div>
+
+            </div>
+        </section>
+
+        <section class="section" id="contacts">
+            <div class="section-heading">
+                <div><p class="eyebrow">NEED HELP?</p><h2>Transport contacts</h2></div>
+                <p>Use the phone links to contact the Transport Team.</p>
+            </div>
+            <div class="contact-grid">
+                <article class="contact-card">
+                    <div class="contact-icon">DR</div>
+                    <div><p class="contact-role">Operations Manager</p><h3>Arjun Mehta</h3><p>Route operations </p><a href="tel:+919000010101">Call +91 90000 10101</a></div>
+                </article>
+                <article class="contact-card">
+                    <div class="contact-icon">TS</div>
+                    <div><p class="contact-role">Transport supervisor</p><h3>Neha Kapoor</h3><p>Student transport helpdesk </p><a href="tel:+919000010202">Call +91 90000 10202</a></div>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer class="gantavya-footer">
+        <div class="footer-quote">
+            <span></span>
+            <p>“Gantavya — Because Every Student Deserves a Smoother Journey.”</p>
+            <span></span>
+        </div>
+        <div class="gf-grid">
+            <section>
+                <h3>Gantavya · LPU Smart Transit</h3>
+                <p>Campus bus route discovery, stop timetable information and transport contacts for the Lovely Professional University community.</p>
+                <p class="gf-tag">“More Than a Route, It’s Your Next Chapter.”</p>
+                <p><small>This is a student prototype and is not an official LPU transport service.</small></p>
+            </section>
+            <section>
+                <h3>Lovely Professional University</h3>
+                <p class="gf-tag">“Transforming Education Transforming India”</p>
+                <p>Jalandhar–Delhi G.T. Road,<br>Phagwara, Punjab, India – 144411</p>
+                <p>Phone: <a href="tel:+911824517000">+91-1824-517000</a></p>
+                <p>Phone: <a href="tel:+911824404404">+91-1824-404404</a></p>
+            </section>
+            <section>
+                <h3>Official links</h3>
+                <p><a href="https://www.lpu.in/" target="_blank" rel="noopener noreferrer">LPU official website ↗</a></p>
+                <p><a href="https://www.lpu.in/contact-us/" target="_blank" rel="noopener noreferrer">Contact LPU ↗</a></p>
+                <p><a href="mailto:info@lpu.co.in">info@lpu.co.in</a></p>
+            </section>
+        </div>
+        <div class="gf-bottom">
+            <span>© 2026 Gantavya · LPU Campus Transport</span>
+            <span>University details: <a href="https://www.lpu.in/contact-us/" target="_blank" rel="noopener noreferrer">official LPU contact page</a>.</span>
+        </div>
+    </footer>
+</body>
+</html>
