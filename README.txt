@@ -12,6 +12,6 @@ How to run:
 Prototype notice:
 All routes, stop times, driver names and phone numbers are sample demonstration data, not verified official LPU transport information. Confirm operational details with LPU Transport before real-world use.
 
-Logo asset: gantavya-logo.png (keep this file in the same folder as index.html).
+Logo asset: gantavya-logo.png.
 
-Hero image asset: campus-bus-hero.png (keep this file in the same folder as index.html and style.css).
+Hero image asset: campus-bus-hero.png.
